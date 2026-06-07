@@ -1,0 +1,40 @@
+name: SansSMP
+version: 1.7.0
+main: fr.sanssmp.SansSMP
+api-version: '1.21'
+author: SansSMP
+description: Epees custom, objets, tokens, rituel, monde event et moderation.
+
+commands:
+  rituel:
+    description: Lance un rituel, ou /rituel stop pour annuler.
+    usage: /rituel [objet|stop]
+    permission: sanssmp.rituel
+  epee:
+    description: Donne un objet custom a un joueur.
+    usage: /epee <objet> [joueur]
+    permission: sanssmp.epee
+  warp:
+    description: /warp event ou /warp return.
+    usage: /warp <event|return>
+    permission: sanssmp.warp
+  event:
+    description: Regle le monde event (/event pvp|build on|off).
+    usage: /event <pvp|build> <on|off>
+    permission: sanssmp.event
+  warn:
+    description: Avertit un joueur (3 = ban 1h, 6 = ban def).
+    usage: /warn <pseudo> [raison]
+    permission: sanssmp.warn
+
+permissions:
+  sanssmp.rituel:
+    default: op
+  sanssmp.epee:
+    default: op
+  sanssmp.warp:
+    default: true
+  sanssmp.event:
+    default: op
+  sanssmp.warn:
+    default: op
